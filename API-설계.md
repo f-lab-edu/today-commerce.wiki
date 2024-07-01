@@ -1,8 +1,8 @@
 ## 1. 사용자 API
 **1.1 회원 가입**
-- method: `POST`
-- endpoint: `/api//users`
+- `[POST] /api/users`
 ```JavaScript
+// body
 {
     name: '이광규',
     email: 'gglee@naver.com',
@@ -14,9 +14,9 @@
 <br>
 
 **1.2 회원정보 수정**
-- method: `PUT`
-- endpoint: `/api//users/{userId}`
+- `[PUT] /api/users/{userId}`
 ```JavaScript
+// body
 {
     name: '이광규',
     email: 'gglee@naver.com',
@@ -29,9 +29,9 @@
 <br>
 
 **1.3 로그인**
-- method: `POST`
-- endpoint: `/api/users/login`
+- `[POST] /api/users/login`
 ```JavaScript
+// body
 {
     email: 'gglee@naver.com',
     password: '1234'
@@ -39,10 +39,17 @@
 ```
 
 **1.4 로그아웃**
-- method: `POST`
-- endpoint: `/api/users/logout`
+- `[POST] /api/users/logout`
 ```JavaScript
+// body
 {
     email: 'gglee@naver.com'
 }
 ```
+
+**1.5 내 정보 조회**
+- `[GET] /api/users/{userId}`
+
+## 2. 상품 API
+**2.1 상품 목록 조회**
+- `[GET] /api/products`
