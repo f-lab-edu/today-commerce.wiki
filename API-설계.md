@@ -2,7 +2,7 @@
 **1.1 회원 가입**
 - `[POST] /api/users`
 ```JavaScript
-// body
+// request body
 {
     name: '이광규',
     email: 'gglee@naver.com',
@@ -16,7 +16,7 @@
 **1.2 회원정보 수정**
 - `[PUT] /api/users/{userId}`
 ```JavaScript
-// body
+// request body
 {
     name: '이광규',
     email: 'gglee@naver.com',
@@ -31,7 +31,7 @@
 **1.3 로그인**
 - `[POST] /api/users/login`
 ```JavaScript
-// body
+// request body
 {
     email: 'gglee@naver.com',
     password: '1234'
@@ -41,7 +41,7 @@
 **1.4 로그아웃**
 - `[POST] /api/users/logout`
 ```JavaScript
-// body
+// request body
 {
     email: 'gglee@naver.com'
 }
