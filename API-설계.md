@@ -51,5 +51,65 @@
 - `[GET] /api/users/{userId}`
 
 ## 2. 상품 API
-**2.1 상품 목록 조회**
+**2.1 상품 목록 조회(페이징 처리)**
 - `[GET] /api/products`
+
+**2.2 상품 상세 정보 조회**
+- `[GET] /api/products/{productId}`
+
+**2.3 상품 검색**
+- `[GET] /api/products/search?kwd={kwd}`
+
+**2.4 상품 등록(판매자만 가능)**
+- `[POST] /api/products`
+```JavaScript
+// request body
+{
+    name: '듀얼 모니터 받침대',
+    description: '',
+    price: 10000,
+    inventory: 30
+}
+```
+
+**2.5 상품 정보 수정(판매자만 가능)**
+- `[PUT] /api/products/{productID}`
+```JavaScript
+// request body
+{
+    name: '듀얼 모니터 받침대',
+    description: '',
+    price: 10000,
+    inventory: 30
+}
+```
+
+## 3. 주문 API
+**3.1 주문하기**
+- `[POST] /orders`
+```JavaScript
+// request body
+{
+    customer: {
+        userId: 1,
+        name: '이광규'
+    },
+    products: [
+        {
+            productId: 1,
+            productName: 'productName 1',
+            quantity: 1,
+            price: 5000
+        },
+        {
+            productId: 2,
+            productName: 'productName 2',
+            quantity: 1,
+            price: 5000
+        }
+    ],
+    paymentType: 'TOSSPAY',
+    shippingCost: 3000,
+    totalPrice: 13000
+}
+```
