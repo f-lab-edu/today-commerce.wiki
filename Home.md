@@ -6,4 +6,4 @@
 
 ### 3. [API 설계](https://github.com/f-lab-edu/today-commerce/wiki/API-%EC%84%A4%EA%B3%84)
 
-### 4. ERD 설계
+### 4. [ERD 설계](https://github.com/f-lab-edu/today-commerce/wiki/ERD-%EC%84%A4%EA%B3%84)
