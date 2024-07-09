@@ -108,8 +108,19 @@
             price: 5000
         }
     ],
-    paymentType: 'TOSSPAY',
     shippingCost: 3000,
     totalPrice: 13000
+}
+```
+
+## 4. 결제 API
+**4.1 결제하기**
+- `[POST] /payments`
+```JavaScript
+// request body
+{
+    orderId: 1,
+    paymentType: 'TOSSPAY',
+    amount: 13000
 }
 ```
